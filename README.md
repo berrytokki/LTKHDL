@@ -1,4 +1,3 @@
-# LTKHDL
 # Đề tài 5: Phân tích hành vi mua sắm của khách hàng Big C
 
 > Đồ án sinh viên. Nếu dữ liệu được tự sinh thì đây là **dữ liệu mô phỏng**, không phải số liệu thật của Big C.
@@ -87,11 +86,11 @@ phan-tich-khach-hang-bigc/
 
 Khoảng 5.000–10.000 dòng, gồm các cột:
 
-`order_id, customer_id, order_datetime, gender, age, occupation, district, store, product_name, category, quantity, unit_price, discount, total_amount, payment_method`
+`ma_don, ma_khach, thoi_gian_mua, gioi_tinh, tuoi, nghe_nghiep, quan_huyen, chi_nhanh, ten_san_pham, danh_muc, so_luong, don_gia, giam_gia, thanh_tien, phuong_thuc_thanh_toan`
 
 - Cài sẵn quy luật mua sắm khi sinh dữ liệu và ghi rõ các giả định.
 - Cố ý chèn lỗi (thiếu, trùng, sai định dạng, ngoại lai) để làm sạch.
-- Mỗi đơn có thể nhiều dòng sản phẩm, nên khi tính giá trị đơn phải gộp theo `order_id`.
+- Mỗi đơn có thể nhiều dòng sản phẩm, nên khi tính giá trị đơn phải gộp theo `ma_don`.
 
 ## 7. Biểu đồ và phân tích
 
@@ -171,3 +170,33 @@ Giới thiệu → Dữ liệu → Làm sạch → Kết quả phân tích → D
 5. Ghép code, kiểm tra
 6. Hoàn thiện Word, slide
 7. Tập demo
+
+## 13. File phụ trách
+
+| File / thư mục | Người phụ trách |
+|---|---|
+| `README.md`, `requirements.txt`, `.gitignore` | Dương |
+| `pages/6_Tableau.py`, `tableau/` | Dương |
+| `tai_lieu/` (bản Word và slide tổng hợp) | Dương |
+| `xu_ly/tao_du_lieu.py`, `xu_ly/lam_sach.py` | Hằng |
+| `pages/3_Lam_sach.py`, `du_lieu/tho/`, `du_lieu/sach/` | Hằng |
+| `xu_ly/phan_tich.py`, `xu_ly/ve_bieu_do.py` | Nhi |
+| `pages/4_Bieu_do.py`, `pages/5_Phan_tich.py` | Nhi |
+| `app.py`, `pages/1_Du_lieu.py`, `pages/2_Quan_ly.py` | Nhật |
+| `xu_ly/co_so_du_lieu.py`, `du_lieu/bigc.sql` | Nhật |
+| `.streamlit/secrets.toml` | Mỗi người tự tạo trên máy mình |
+| `tai_lieu/hinh_anh/` | Ai làm phần nào thì thêm ảnh phần đó |
+
+Muốn sửa file của người khác thì báo người đó trước để tránh đè code.
+
+## 14. Quy ước viết code
+
+- Tên file, biến, hàm, cột: tiếng Việt **không dấu**, nối bằng `_` (ví dụ `tong_tien`, `lam_sach_du_lieu`).
+- Chú thích và chữ hiển thị trên app: tiếng Việt **có dấu**.
+- Từ khóa Python, SQL và tên hàm của thư viện giữ nguyên tiếng Anh.
+
+```python
+# Tính tổng tiền của từng đơn hàng
+def tinh_tong_don(du_lieu):
+    return du_lieu.groupby("ma_don")["thanh_tien"].sum()
+```
