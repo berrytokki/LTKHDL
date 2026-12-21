@@ -171,7 +171,7 @@ Giới thiệu → Dữ liệu → Làm sạch → Kết quả phân tích → D
 6. Hoàn thiện Word, slide
 7. Tập demo
 
-## 13. File phụ trách
+## 13. Ai quản lý file nào
 
 | File / thư mục | Người phụ trách |
 |---|---|
@@ -200,3 +200,49 @@ Muốn sửa file của người khác thì báo người đó trước để tr
 def tinh_tong_don(du_lieu):
     return du_lieu.groupby("ma_don")["thanh_tien"].sum()
 ```
+
+## 15. Bảng thống nhất dữ liệu
+
+| Cột | Kiểu (MySQL) | Quy ước |
+|---|---|---|
+| `ma_don` | VARCHAR(10) | DH00001 |
+| `ma_khach` | VARCHAR(10) | KH0001 |
+| `thoi_gian_mua` | DATETIME | 2026-12-21 18:30:00 |
+| `gioi_tinh` | VARCHAR(10) | Nam, Nữ, Khác |
+| `tuoi` | INT | 16–80 |
+| `nghe_nghiep` | VARCHAR(50) | Học sinh - Sinh viên, Nhân viên văn phòng, Công nhân, Kinh doanh, Nội trợ, Hưu trí, Khác |
+| `quan_huyen`, `chi_nhanh` | VARCHAR(100) | Có dấu |
+| `ten_san_pham`, `danh_muc` | VARCHAR(100) | Có dấu |
+| `so_luong` | INT | Lớn hơn 0 |
+| `don_gia` | INT | VNĐ |
+| `giam_gia` | DECIMAL(4,2) | 0–1 (0.10 là giảm 10%) |
+| `thanh_tien` | BIGINT | so_luong × don_gia × (1 − giam_gia), làm tròn |
+| `phuong_thuc_thanh_toan` | VARCHAR(30) | Tiền mặt, Thẻ, Ví điện tử, Chuyển khoản |
+
+Database tên `bigc`, bảng tên `ban_hang`. Bảng có thêm cột `id` tự tăng làm khóa chính (vì một đơn có nhiều dòng).
+
+## 16. Bảng thống nhất hàm
+
+| Hàm | File | Nhận vào → Trả ra | Người viết |
+|---|---|---|---|
+| `tao_du_lieu(so_dong)` | `tao_du_lieu.py` | số dòng → DataFrame thô | Hằng |
+| `lam_sach_du_lieu(du_lieu)` | `lam_sach.py` | DataFrame thô → DataFrame sạch | Hằng |
+| `tai_du_lieu()` | `co_so_du_lieu.py` | không → DataFrame từ MySQL | Nhật |
+| `luu_du_lieu(du_lieu)` | `co_so_du_lieu.py` | DataFrame → ghi vào MySQL | Nhật |
+| `tinh_rfm(du_lieu)` | `phan_tich.py` | DataFrame → bảng RFM | Nhi |
+| `ve_doanh_thu_danh_muc(du_lieu)` | `ve_bieu_do.py` | DataFrame → biểu đồ Plotly | Nhi |
+
+Muốn đổi tên cột hay tên hàm thì báo cả nhóm và sửa bảng này trước.
+
+## 17. Thứ tự phụ thuộc
+
+| Bước | Việc | Người làm | Cần chờ |
+|---|---|---|---|
+| 1 | Chốt bảng ở mục 15, 16; tạo repo | Dương và cả nhóm | Không |
+| 2 | Tạo file mẫu 100 dòng sạch `du_lieu/sach/mau.csv` | Hằng | Bước 1 |
+| 3a | Sinh dữ liệu đầy đủ và làm sạch | Hằng | Bước 2 |
+| 3b | Biểu đồ, RFM (chạy trên file mẫu) | Nhi | Bước 2 |
+| 3c | MySQL, CRUD, khung app | Nhật | Bước 2 |
+| 3d | Làm thử dashboard Tableau | Dương | Bước 2 |
+| 4 | Thay file mẫu bằng dữ liệu thật, ghép code | Dương và cả nhóm | Bước 3 |
+| 5 | Chốt nhận xét, Tableau, ảnh chụp, Word, slide | Cả nhóm | Bước 4 |
