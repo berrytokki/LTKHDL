@@ -1,0 +1,101 @@
+﻿ma_don,ma_khach,gioi_tinh,tuoi,nghe_nghiep,quan_huyen,thoi_gian_mua,chi_nhanh,ten_san_pham,danh_muc,so_luong,don_gia,giam_gia,thanh_tien,phuong_thuc_thanh_toan
+DH00001,KH0338,Nữ,52,Khác,Cầu Giấy,2026-11-07 18:42:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,3,32000,0.1,86400,Thẻ
+DH00001,KH0338,Nữ,52,Khác,Cầu Giấy,2026-11-07 18:42:00,Big C Cầu Giấy,Dầu gội,Chăm sóc cá nhân,4,120000,0.05,456000,Thẻ
+DH00001,KH0338,Nữ,52,Khác,Cầu Giấy,2026-11-07 18:42:00,Big C Cầu Giấy,Cà phê,Đồ uống,4,65000,0.0,260000,Thẻ
+DH00002,KH0377,Nam,68,Hưu trí,Long Biên,2026-04-27 07:23:00,Big C Long Biên,Cà phê,Đồ uống,1,65000,0.1,58500,Tiền mặt
+DH00002,KH0377,Nam,68,Hưu trí,Long Biên,2026-04-27 07:23:00,Big C Long Biên,Rau cải,Thực phẩm tươi,3,18000,0.0,54000,Tiền mặt
+DH00003,KH0053,Nam,30,Khác,Hà Đông,2026-02-03 18:48:00,Big C Hà Đông,Sữa tươi,Đồ uống,1,32000,0.05,30400,Tiền mặt
+DH00003,KH0053,Nam,30,Khác,Hà Đông,2026-02-03 18:48:00,Big C Hà Đông,Rau cải,Thực phẩm tươi,1,18000,0.1,16200,Tiền mặt
+DH00004,KH0384,Nữ,24,Kinh doanh,Long Biên,2026-02-26 20:50:00,Big C Long Biên,Nước ngọt,Đồ uống,3,12000,0.0,36000,Tiền mặt
+DH00004,KH0384,Nữ,24,Kinh doanh,Long Biên,2026-02-26 20:50:00,Big C Long Biên,Dầu gội,Chăm sóc cá nhân,4,120000,0.0,480000,Tiền mặt
+DH00004,KH0384,Nữ,24,Kinh doanh,Long Biên,2026-02-26 20:50:00,Big C Long Biên,Nồi inox,Gia dụng,5,250000,0.05,1187500,Tiền mặt
+DH00004,KH0384,Nữ,24,Kinh doanh,Long Biên,2026-02-26 20:50:00,Big C Long Biên,Trứng gà,Thực phẩm tươi,5,35000,0.1,157500,Tiền mặt
+DH00005,KH0035,Nam,71,Hưu trí,Hà Đông,2026-05-22 08:14:00,Big C Hà Đông,Thịt heo,Thực phẩm tươi,2,85000,0.1,153000,Chuyển khoản
+DH00005,KH0035,Nam,71,Hưu trí,Hà Đông,2026-05-22 08:14:00,Big C Hà Đông,Dầu gội,Chăm sóc cá nhân,1,120000,0.0,120000,Chuyển khoản
+DH00005,KH0035,Nam,71,Hưu trí,Hà Đông,2026-05-22 08:14:00,Big C Hà Đông,Cà phê,Đồ uống,2,65000,0.05,123500,Chuyển khoản
+DH00006,KH0090,Nữ,34,Kinh doanh,Cầu Giấy,2026-03-19 14:20:00,Big C Cầu Giấy,Dầu gội,Chăm sóc cá nhân,3,120000,0.0,360000,Thẻ
+DH00006,KH0090,Nữ,34,Kinh doanh,Cầu Giấy,2026-03-19 14:20:00,Big C Cầu Giấy,Nước rửa chén,Gia dụng,4,30000,0.0,120000,Thẻ
+DH00006,KH0090,Nữ,34,Kinh doanh,Cầu Giấy,2026-03-19 14:20:00,Big C Cầu Giấy,Rau cải,Thực phẩm tươi,3,18000,0.05,51300,Thẻ
+DH00007,KH0156,Nam,41,Nhân viên văn phòng,Hà Đông,2026-10-15 18:54:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.05,99750,Tiền mặt
+DH00007,KH0156,Nam,41,Nhân viên văn phòng,Hà Đông,2026-10-15 18:54:00,Big C Hà Đông,Nồi inox,Gia dụng,2,250000,0.1,450000,Tiền mặt
+DH00007,KH0156,Nam,41,Nhân viên văn phòng,Hà Đông,2026-10-15 18:54:00,Big C Hà Đông,Thịt heo,Thực phẩm tươi,3,85000,0.1,229500,Tiền mặt
+DH00008,KH0310,Nữ,29,Kinh doanh,Cầu Giấy,2026-05-28 20:49:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,5,32000,0.0,160000,Chuyển khoản
+DH00008,KH0310,Nữ,29,Kinh doanh,Cầu Giấy,2026-05-28 20:49:00,Big C Cầu Giấy,Nồi inox,Gia dụng,4,250000,0.05,950000,Chuyển khoản
+DH00008,KH0310,Nữ,29,Kinh doanh,Cầu Giấy,2026-05-28 20:49:00,Big C Cầu Giấy,Nước ngọt,Đồ uống,4,12000,0.05,45600,Chuyển khoản
+DH00009,KH0210,Nữ,51,Nội trợ,Cầu Giấy,2026-05-31 10:45:00,Big C Cầu Giấy,Dầu gội,Chăm sóc cá nhân,4,120000,0.1,432000,Ví điện tử
+DH00009,KH0210,Nữ,51,Nội trợ,Cầu Giấy,2026-05-31 10:45:00,Big C Cầu Giấy,Nồi inox,Gia dụng,4,250000,0.1,900000,Ví điện tử
+DH00009,KH0210,Nữ,51,Nội trợ,Cầu Giấy,2026-05-31 10:45:00,Big C Cầu Giấy,Rau cải,Thực phẩm tươi,6,18000,0.1,97200,Ví điện tử
+DH00010,KH0436,Nữ,30,Nội trợ,Long Biên,2026-02-09 16:09:00,Big C Long Biên,Nước ngọt,Đồ uống,4,12000,0.0,48000,Thẻ
+DH00011,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-07-30 20:25:00,Big C Hà Đông,Nước ngọt,Đồ uống,4,12000,0.0,48000,Thẻ
+DH00011,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-07-30 20:25:00,Big C Hà Đông,Trứng gà,Thực phẩm tươi,3,35000,0.1,94500,Thẻ
+DH00011,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-07-30 20:25:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,4,35000,0.05,133000,Thẻ
+DH00011,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-07-30 20:25:00,Big C Hà Đông,Sữa tươi,Đồ uống,2,32000,0.1,57600,Thẻ
+DH00012,KH0343,Nữ,71,Hưu trí,Long Biên,2026-08-13 07:44:00,Big C Long Biên,Dầu gội,Chăm sóc cá nhân,3,120000,0.0,360000,Tiền mặt
+DH00013,KH0459,Nam,65,Hưu trí,Hà Đông,2026-09-14 07:17:00,Big C Hà Đông,Cà phê,Đồ uống,2,65000,0.0,130000,Ví điện tử
+DH00013,KH0459,Nam,65,Hưu trí,Hà Đông,2026-09-14 07:17:00,Big C Hà Đông,Trứng gà,Thực phẩm tươi,1,35000,0.05,33250,Ví điện tử
+DH00013,KH0459,Nam,65,Hưu trí,Hà Đông,2026-09-14 07:17:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.05,99750,Ví điện tử
+DH00013,KH0459,Nam,65,Hưu trí,Hà Đông,2026-09-14 07:17:00,Big C Hà Đông,Sữa tươi,Đồ uống,3,32000,0.0,96000,Ví điện tử
+DH00014,KH0393,Nữ,62,Hưu trí,Hà Đông,2026-07-23 09:34:00,Big C Hà Đông,Nước rửa chén,Gia dụng,2,30000,0.05,57000,Thẻ
+DH00014,KH0393,Nữ,62,Hưu trí,Hà Đông,2026-07-23 09:34:00,Big C Hà Đông,Nồi inox,Gia dụng,2,250000,0.1,450000,Thẻ
+DH00014,KH0393,Nữ,62,Hưu trí,Hà Đông,2026-07-23 09:34:00,Big C Hà Đông,Trứng gà,Thực phẩm tươi,3,35000,0.0,105000,Thẻ
+DH00015,KH0104,Nam,41,Kinh doanh,Long Biên,2026-10-27 14:43:00,Big C Long Biên,Rau cải,Thực phẩm tươi,3,18000,0.0,54000,Chuyển khoản
+DH00015,KH0104,Nam,41,Kinh doanh,Long Biên,2026-10-27 14:43:00,Big C Long Biên,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.0,105000,Chuyển khoản
+DH00015,KH0104,Nam,41,Kinh doanh,Long Biên,2026-10-27 14:43:00,Big C Long Biên,Thịt heo,Thực phẩm tươi,4,85000,0.05,323000,Chuyển khoản
+DH00015,KH0104,Nam,41,Kinh doanh,Long Biên,2026-10-27 14:43:00,Big C Long Biên,Sữa tươi,Đồ uống,4,32000,0.05,121600,Chuyển khoản
+DH00016,KH0431,Nam,28,Kinh doanh,Hà Đông,2026-06-25 14:44:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.05,99750,Ví điện tử
+DH00017,KH0208,Nam,33,Kinh doanh,Hà Đông,2026-03-23 20:04:00,Big C Hà Đông,Nồi inox,Gia dụng,3,250000,0.0,750000,Tiền mặt
+DH00017,KH0208,Nam,33,Kinh doanh,Hà Đông,2026-03-23 20:04:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.0,105000,Tiền mặt
+DH00017,KH0208,Nam,33,Kinh doanh,Hà Đông,2026-03-23 20:04:00,Big C Hà Đông,Thịt heo,Thực phẩm tươi,4,85000,0.05,323000,Tiền mặt
+DH00017,KH0208,Nam,33,Kinh doanh,Hà Đông,2026-03-23 20:04:00,Big C Hà Đông,Cà phê,Đồ uống,3,65000,0.0,195000,Tiền mặt
+DH00018,KH0402,Nam,71,Hưu trí,Long Biên,2026-03-12 09:32:00,Big C Long Biên,Cà phê,Đồ uống,1,65000,0.0,65000,Chuyển khoản
+DH00018,KH0402,Nam,71,Hưu trí,Long Biên,2026-03-12 09:32:00,Big C Long Biên,Kem đánh răng,Chăm sóc cá nhân,1,35000,0.1,31500,Chuyển khoản
+DH00018,KH0402,Nam,71,Hưu trí,Long Biên,2026-03-12 09:32:00,Big C Long Biên,Trứng gà,Thực phẩm tươi,2,35000,0.05,66500,Chuyển khoản
+DH00019,KH0113,Nam,28,Nhân viên văn phòng,Hà Đông,2026-05-15 20:37:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,4,35000,0.05,133000,Thẻ
+DH00019,KH0113,Nam,28,Nhân viên văn phòng,Hà Đông,2026-05-15 20:37:00,Big C Hà Đông,Thịt heo,Thực phẩm tươi,3,85000,0.1,229500,Thẻ
+DH00020,KH0105,Nam,70,Hưu trí,Cầu Giấy,2026-05-12 09:36:00,Big C Cầu Giấy,Dầu gội,Chăm sóc cá nhân,1,120000,0.0,120000,Chuyển khoản
+DH00021,KH0026,Nữ,33,Nội trợ,Long Biên,2026-10-14 16:32:00,Big C Long Biên,Nồi inox,Gia dụng,3,250000,0.1,675000,Thẻ
+DH00022,KH0063,Nữ,45,Nhân viên văn phòng,Cầu Giấy,2026-02-10 20:09:00,Big C Cầu Giấy,Nước rửa chén,Gia dụng,4,30000,0.05,114000,Chuyển khoản
+DH00023,KH0437,Nam,48,Nội trợ,Long Biên,2026-03-04 10:59:00,Big C Long Biên,Dầu gội,Chăm sóc cá nhân,2,120000,0.1,216000,Ví điện tử
+DH00024,KH0148,Nam,71,Hưu trí,Hà Đông,2026-05-22 07:59:00,Big C Hà Đông,Nước ngọt,Đồ uống,2,12000,0.05,22800,Tiền mặt
+DH00024,KH0148,Nam,71,Hưu trí,Hà Đông,2026-05-22 07:59:00,Big C Hà Đông,Nồi inox,Gia dụng,3,250000,0.05,712500,Tiền mặt
+DH00025,KH0398,Nam,43,Nhân viên văn phòng,Hà Đông,2026-11-17 20:47:00,Big C Hà Đông,Trứng gà,Thực phẩm tươi,3,35000,0.1,94500,Tiền mặt
+DH00025,KH0398,Nam,43,Nhân viên văn phòng,Hà Đông,2026-11-17 20:47:00,Big C Hà Đông,Cà phê,Đồ uống,3,65000,0.1,175500,Tiền mặt
+DH00025,KH0398,Nam,43,Nhân viên văn phòng,Hà Đông,2026-11-17 20:47:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,2,35000,0.1,63000,Tiền mặt
+DH00025,KH0398,Nam,43,Nhân viên văn phòng,Hà Đông,2026-11-17 20:47:00,Big C Hà Đông,Nồi inox,Gia dụng,4,250000,0.1,900000,Tiền mặt
+DH00026,KH0493,Nam,29,Nội trợ,Long Biên,2026-05-12 09:21:00,Big C Long Biên,Thịt heo,Thực phẩm tươi,3,85000,0.05,242250,Ví điện tử
+DH00026,KH0493,Nam,29,Nội trợ,Long Biên,2026-05-12 09:21:00,Big C Long Biên,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.1,94500,Ví điện tử
+DH00026,KH0493,Nam,29,Nội trợ,Long Biên,2026-05-12 09:21:00,Big C Long Biên,Sữa tươi,Đồ uống,2,32000,0.0,64000,Ví điện tử
+DH00027,KH0399,Nữ,49,Nội trợ,Hà Đông,2026-07-20 09:36:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,2,35000,0.1,63000,Chuyển khoản
+DH00027,KH0399,Nữ,49,Nội trợ,Hà Đông,2026-07-20 09:36:00,Big C Hà Đông,Nước rửa chén,Gia dụng,2,30000,0.05,57000,Chuyển khoản
+DH00028,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-04-09 19:56:00,Big C Hà Đông,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.05,99750,Chuyển khoản
+DH00028,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-04-09 19:56:00,Big C Hà Đông,Sữa tươi,Đồ uống,3,32000,0.0,96000,Chuyển khoản
+DH00028,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-04-09 19:56:00,Big C Hà Đông,Thịt heo,Thực phẩm tươi,3,85000,0.05,242250,Chuyển khoản
+DH00028,KH0307,Nam,32,Nhân viên văn phòng,Hà Đông,2026-04-09 19:56:00,Big C Hà Đông,Rau cải,Thực phẩm tươi,4,18000,0.1,64800,Chuyển khoản
+DH00029,KH0016,Nam,50,Kinh doanh,Hà Đông,2026-10-08 14:24:00,Big C Hà Đông,Thịt heo,Thực phẩm tươi,3,85000,0.1,229500,Chuyển khoản
+DH00029,KH0016,Nam,50,Kinh doanh,Hà Đông,2026-10-08 14:24:00,Big C Hà Đông,Nồi inox,Gia dụng,5,250000,0.1,1125000,Chuyển khoản
+DH00029,KH0016,Nam,50,Kinh doanh,Hà Đông,2026-10-08 14:24:00,Big C Hà Đông,Cà phê,Đồ uống,3,65000,0.0,195000,Chuyển khoản
+DH00029,KH0016,Nam,50,Kinh doanh,Hà Đông,2026-10-08 14:24:00,Big C Hà Đông,Trứng gà,Thực phẩm tươi,4,35000,0.05,133000,Chuyển khoản
+DH00030,KH0394,Nữ,74,Hưu trí,Cầu Giấy,2026-09-24 07:47:00,Big C Cầu Giấy,Thịt heo,Thực phẩm tươi,2,85000,0.1,153000,Tiền mặt
+DH00030,KH0394,Nữ,74,Hưu trí,Cầu Giấy,2026-09-24 07:47:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,1,32000,0.05,30400,Tiền mặt
+DH00031,KH0377,Nam,68,Hưu trí,Long Biên,2026-11-06 08:06:00,Big C Long Biên,Nước ngọt,Đồ uống,1,12000,0.05,11400,Thẻ
+DH00032,KH0101,Nữ,51,Khác,Cầu Giấy,2026-01-06 18:50:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,3,32000,0.05,91200,Chuyển khoản
+DH00033,KH0070,Nữ,53,Nhân viên văn phòng,Cầu Giấy,2026-03-29 20:10:00,Big C Cầu Giấy,Dầu gội,Chăm sóc cá nhân,4,120000,0.0,480000,Chuyển khoản
+DH00033,KH0070,Nữ,53,Nhân viên văn phòng,Cầu Giấy,2026-03-29 20:10:00,Big C Cầu Giấy,Nước rửa chén,Gia dụng,4,30000,0.0,120000,Chuyển khoản
+DH00033,KH0070,Nữ,53,Nhân viên văn phòng,Cầu Giấy,2026-03-29 20:10:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,4,32000,0.0,128000,Chuyển khoản
+DH00034,KH0036,Nam,55,Khác,Long Biên,2026-01-21 18:05:00,Big C Long Biên,Rau cải,Thực phẩm tươi,2,18000,0.1,32400,Tiền mặt
+DH00035,KH0291,Nam,53,Nhân viên văn phòng,Long Biên,2026-01-29 20:02:00,Big C Long Biên,Nước rửa chén,Gia dụng,3,30000,0.05,85500,Ví điện tử
+DH00035,KH0291,Nam,53,Nhân viên văn phòng,Long Biên,2026-01-29 20:02:00,Big C Long Biên,Sữa tươi,Đồ uống,4,32000,0.1,115200,Ví điện tử
+DH00036,KH0228,Nam,55,Hưu trí,Long Biên,2026-08-24 08:10:00,Big C Long Biên,Rau cải,Thực phẩm tươi,2,18000,0.1,32400,Thẻ
+DH00037,KH0131,Nữ,74,Hưu trí,Long Biên,2026-05-21 07:45:00,Big C Long Biên,Cà phê,Đồ uống,3,65000,0.0,195000,Tiền mặt
+DH00037,KH0131,Nữ,74,Hưu trí,Long Biên,2026-05-21 07:45:00,Big C Long Biên,Kem đánh răng,Chăm sóc cá nhân,3,35000,0.1,94500,Tiền mặt
+DH00037,KH0131,Nữ,74,Hưu trí,Long Biên,2026-05-21 07:45:00,Big C Long Biên,Nước rửa chén,Gia dụng,1,30000,0.0,30000,Tiền mặt
+DH00037,KH0131,Nữ,74,Hưu trí,Long Biên,2026-05-21 07:45:00,Big C Long Biên,Trứng gà,Thực phẩm tươi,3,35000,0.0,105000,Tiền mặt
+DH00038,KH0346,Nữ,38,Kinh doanh,Cầu Giấy,2026-08-06 20:06:00,Big C Cầu Giấy,Kem đánh răng,Chăm sóc cá nhân,4,35000,0.05,133000,Thẻ
+DH00038,KH0346,Nữ,38,Kinh doanh,Cầu Giấy,2026-08-06 20:06:00,Big C Cầu Giấy,Rau cải,Thực phẩm tươi,3,18000,0.05,51300,Thẻ
+DH00038,KH0346,Nữ,38,Kinh doanh,Cầu Giấy,2026-08-06 20:06:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,5,32000,0.0,160000,Thẻ
+DH00038,KH0346,Nữ,38,Kinh doanh,Cầu Giấy,2026-08-06 20:06:00,Big C Cầu Giấy,Trứng gà,Thực phẩm tươi,3,35000,0.1,94500,Thẻ
+DH00039,KH0339,Nữ,30,Công nhân,Cầu Giấy,2026-07-06 19:36:00,Big C Cầu Giấy,Thịt heo,Thực phẩm tươi,1,85000,0.05,80750,Tiền mặt
+DH00039,KH0339,Nữ,30,Công nhân,Cầu Giấy,2026-07-06 19:36:00,Big C Cầu Giấy,Nước ngọt,Đồ uống,3,12000,0.1,32400,Tiền mặt
+DH00039,KH0339,Nữ,30,Công nhân,Cầu Giấy,2026-07-06 19:36:00,Big C Cầu Giấy,Dầu gội,Chăm sóc cá nhân,3,120000,0.0,360000,Tiền mặt
+DH00039,KH0339,Nữ,30,Công nhân,Cầu Giấy,2026-07-06 19:36:00,Big C Cầu Giấy,Sữa tươi,Đồ uống,3,32000,0.1,86400,Tiền mặt
+DH00040,KH0273,Nam,29,Nhân viên văn phòng,Long Biên,2026-01-13 20:57:00,Big C Long Biên,Sữa tươi,Đồ uống,4,32000,0.05,121600,Thẻ
